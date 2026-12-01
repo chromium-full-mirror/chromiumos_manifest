@@ -932,8 +932,4 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            groups="notdefault">
     <annotation name="branch-mode" value="drop" />
   </project>
-  <project path="infra_virtualenv"
-           name="chromiumos/infra_virtualenv">
-    <annotation name="branch-mode" value="drop" />
-  </project>
 </manifest>
