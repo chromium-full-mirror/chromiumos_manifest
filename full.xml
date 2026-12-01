@@ -700,7 +700,8 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            revision="refs/heads/chromeos-btpeer"
            sync-c="true" />
   <project path="src/third_party/pigweed"
-           name="chromiumos/third_party/pigweed/pigweed" />
+           name="chromiumos/third_party/pigweed/pigweed"
+           groups="firmware" />
   <project path="src/third_party/poly-updater"
            name="chromiumos/third_party/poly-updater" />
   <project path="src/third_party/portage-stable"
