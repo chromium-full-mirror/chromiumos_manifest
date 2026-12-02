@@ -785,7 +785,7 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
   <project path="src/chromium/depot_tools"
            remote="chromium"
            name="chromium/tools/depot_tools"
-           revision="82ce5edfbbb5fceb92ad43f5a5f1c91cd2cbb2a5"
+           revision="82cb3177e00595767b494da5a1674e01c7e36594"
            groups="minilayout,paygen,firmware,buildtools,labtools,ti50" />  <!-- autoroll:depot_tools -->
   <project path="src/chromium/src/components/policy"
            remote="chromium"
