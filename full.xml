@@ -470,7 +470,7 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            revision="da265e1b72742e541c4638952a63dab221a0a266" />
   <project path="src/third_party/clvk"
            name="chromiumos/third_party/clvk"
-           revision="c821386d4a46a28e3357831f5527627b1ff1b2a8" />
+           revision="b39bd242f86da9374637a1cde040b7cc8847348d" />
   <project path="src/third_party/coreboot"
            name="chromiumos/third_party/coreboot"
            groups="firmware,fwsdk" />
