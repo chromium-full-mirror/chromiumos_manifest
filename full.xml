@@ -291,6 +291,12 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
            groups="firmware">
     <annotation name="branch-mode" value="pin" />
   </project>
+  <project path="src/platform/release-firmware/fpmcu-helipilot/ec-main"
+           name="chromiumos/platform/ec"
+           revision="refs/heads/firmware-fpmcu-helipilot-ec-main-release"
+           groups="firmware">
+    <annotation name="branch-mode" value="pin" />
+  </project>
   <project path="src/platform/release-firmware/fpmcu-helipilot/zephyrproject"
            name="chromiumos/third_party/zephyrproject"
            revision="refs/heads/firmware-fpmcu-helipilot-release"
