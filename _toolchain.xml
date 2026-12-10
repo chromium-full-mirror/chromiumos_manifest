@@ -8,6 +8,6 @@
        DO NOT add repositories here without consulting CI. -->
   <project path="src/third_party/llvm-project"
            name="external/github.com/llvm/llvm-project"
-           revision="891396f6cdbb32a76bc1a1c1f9f4f0ff243c8b7b"
+           revision="68e22d79ba2afc17e745c322ae45e2ad36db08ae"
            groups="notdefault,toolchain,bazel" />
 </manifest>
