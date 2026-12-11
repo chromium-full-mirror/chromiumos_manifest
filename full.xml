@@ -501,6 +501,11 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
   <project path="src/third_party/dhcpcd-legacy"
            name="chromiumos/third_party/dhcpcd"
            revision="refs/heads/chromeos-7" />
+  <!-- Pinned to the arm-trusted-firmware contrib/dtc gitlink. -->
+  <project path="src/third_party/dtc"
+           name="external/git.kernel.org/utils/dtc/dtc"
+           revision="8f48565e5cfedc74d3f7512f1e0188e9d85dc1de"
+           groups="firmware" />
   <project path="src/third_party/eclass-overlay"
            name="chromiumos/overlays/eclass-overlay"
            groups="minilayout,paygen,firmware,labtools" />
@@ -785,6 +790,11 @@ See https://www.chromium.org/chromium-os/developer-library/guides/development/de
   <project path="src/third_party/zephyrproject"
            name="chromiumos/third_party/zephyrproject"
            groups="firmware,zephyr,fwsdk" />
+  <!-- Pinned to the arm-trusted-firmware contrib/zlib gitlink. -->
+  <project path="src/third_party/zlib"
+           name="external/github.com/madler/zlib"
+           revision="da607da739fa6047df13e66a2af6b8bec7c2a498"
+           groups="firmware" />
 
   <!-- Chromium repositories.
        We try to check out repos under src/chromium/ using the same layout as a
