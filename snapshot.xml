@@ -71,7 +71,7 @@
   <project name="chromiumos/infra/proto" path="infra/proto" revision="1efd8d9156d0d02ae19261a0b3b7bb6a9f4b1c4c" upstream="refs/heads/main" dest-branch="refs/heads/main">
     <annotation name="branch-mode" value="tot" />
   </project>
-  <project name="chromiumos/infra/recipes" path="infra/recipes" revision="a9845b93ddf5d3b14fd33c0551e40154aeb4b219" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="chromeos-admin">
+  <project name="chromiumos/infra/recipes" path="infra/recipes" revision="8fa4fcaf77b3727646e4b2ddb01f51f15d0c3852" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="chromeos-admin">
     <annotation name="branch-mode" value="drop" />
   </project>
   <project name="chromiumos/infra/test-scheduling" path="infra/test-scheduling" revision="6d829c7aa80ac30ef0bae5b7b47171565fac3ff5" upstream="refs/heads/main" dest-branch="refs/heads/main" groups="notdefault">
